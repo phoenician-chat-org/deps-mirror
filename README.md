@@ -10,6 +10,7 @@ Built into the app:
 - libnode: Node.js built as a library for Android, arm64 and x86_64 (`libnode-92f64ced93369253`, `libnode-494653d80054f95e`). libnode is built by us from the Node.js source and has no upstream.
 - [libsodium](https://libsodium.org/) 1.0.20 (`libsodium-1.0.20`)
 - [OpenSSL](https://www.openssl.org/) 3.5.10 (`openssl-3.5.10`)
+- [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) v7.1.10: the libsimplex library from upstream's Linux `.deb` (x86_64) and Android APK (arm64) (`simplex-chat-v7.1.10`)
 
 Source code, each a `git archive` of one upstream commit:
 - Tor and the libraries in its bundle: [tor](https://gitlab.torproject.org/tpo/core/tor), [tor-browser-build](https://gitlab.torproject.org/tpo/applications/tor-browser-build), [libevent](https://github.com/libevent/libevent), [zlib](https://github.com/madler/zlib), [zstd](https://github.com/facebook/zstd)
